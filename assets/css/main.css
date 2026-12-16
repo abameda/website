@@ -198,8 +198,8 @@ a.src:hover { background: var(--audit); color: var(--audit-ink); }
 }
 .idphoto { grid-area: photo; border-inline-start: 1px solid var(--rule); padding-inline-start: var(--gap); }
 .idphoto img {
-  width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 18%;
-  filter: grayscale(1) contrast(1.06); border: 1px solid var(--rule);
+  width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 30%;
+  border: 1px solid var(--rule);
 }
 .now { grid-area: now; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap); }
 .now .k { font: 700 1.375rem/1.1 var(--f-display); }
