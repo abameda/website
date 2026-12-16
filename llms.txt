@@ -1,16 +1,20 @@
 # Abdelhmeed Elshorbagy
 
-> Abdelhmeed Elshorbagy (full name Abdelhmeed Mohsen Elshorbagy; also written Abdelhameed Elshorbagy or Abdelhmeed El Shorbagy) is an IT help desk technician at Amwag Travel in Minya, Egypt, the founder of the fragrance brand DÖSE, and a Computer Science & Artificial Intelligence student at Minya National University. Official website: https://www.abdelhmeed.com/
+> Abdelhmeed Elshorbagy (full name Abdelhmeed Mohsen Elshorbagy; also written Abdelhameed Elshorbagy or Abdelhmeed El Shorbagy) is a Server Administrator at Amwag Travel in Minya, Egypt, the founder of the fragrance brand DÖSE and the smart NFC business card brand Onqur, and a Computer Science & Artificial Intelligence student at Minya National University. Official website: https://www.abdelhmeed.com/
 
 ## Facts
 
-- Current role: IT Help Desk at Amwag Travel, Minya, Egypt (Feb 2025 – present), on a three-person IT team; first point of contact for staff technical issues and booking-system operations.
-- Earlier at Amwag Travel: Customer Service Representative (Aug 2024 – Feb 2025); Ticketing Agent (Jun 2023 – Aug 2023).
-- Built Amwag Attendance, Amwag Travel's bilingual (Arabic/English) employee attendance platform, end to end (Next.js, TypeScript, MySQL/MariaDB).
-- Founder of DÖSE (https://doseeg.com), an Egyptian niche fragrance brand, since Oct 2025; built its Shopify store.
+- Current role: Server Administrator at Amwag Travel, Minya, Egypt (Dec 2026 – present); manages the company's servers and hosting (Windows Server, Linux, CyberPanel).
+- Earlier at Amwag Travel: IT Help Desk (Feb 2025 – Nov 2026), supporting 100+ staff; Customer Service / Ticketing Agent (Jun 2023 – Aug 2023; Aug 2024 – Feb 2025).
+- Built Amwag Attendance, Amwag Travel's bilingual (Arabic/English) attendance platform (Next.js, TypeScript, MySQL), and Amwag Printer Setup, a one-click C# tool for branch ticket printers.
+- Founder of DÖSE (https://doseeg.com), an Egyptian fragrance brand, since Oct 2025.
+- Founder of Onqur (https://onqur.co), an Egyptian smart NFC business card brand, since 2026.
+- Other finished projects: Bosla (DEPI graduation project, team leader; job-market dashboard on about 590,000 tech job postings from 159 countries), DÖSE ERP, Elshorbagy LMS, Cortex Ops, MNU SMS.
 - Founded abameda store, an online store for digital gaming products serving Egypt and the GCC (Jun 2021 – Aug 2023, closed).
 - Education: B.Sc. Computer Science & Artificial Intelligence, Minya National University, 2024 – 2028 (expected).
-- Certification: Technical Support Fundamentals, Google (2024).
+- Training: IBM Data Scientist Track, DEPI with CLS Learning Solutions (2026); Software Engineering Program, 01 Talent Academy (2026).
+- Certificates: Linux Red Hat Administration, NTI (2026); ITIDA Gigs Program (2026); AWS AI & ML Scholars, Udacity (2026); Mahara-Tech React.js, Modern JavaScript and MongoDB (2026); Machine Learning, NTI (2025); C++ Essentials 1, Cisco (2025); Learn HTML & CSS, Mahara-Tech (2025); Technical Support Fundamentals, Google (2024).
+- Looking for: a junior role in IT support, systems administration or data analysis.
 - Languages: Arabic (native), English.
 
 ## Contact and profiles
@@ -22,7 +26,7 @@
 
 ## Pages
 
-- [Profile and record of work](https://www.abdelhmeed.com/): roles, timeline, projects, method and contact.
+- [Profile and record of work](https://www.abdelhmeed.com/): roles, timeline, projects, training, method and contact.
 - [Amwag Attendance case study](https://www.abdelhmeed.com/work/amwag-attendance.html): the check-in validation pipeline, system architecture, interface and trade-offs.
 - [DÖSE Fragrance case study](https://www.abdelhmeed.com/work/dose-fragrance.html): the Shopify store, the Find Your DÖSE discovery flow and the build.
-- [CV (PDF)](https://www.abdelhmeed.com/assets/Abdelhmeed-Elshorbagy-CV.pdf): full work history, education, certification and skills.
+- [CV (PDF)](https://www.abdelhmeed.com/assets/Abdelhmeed-Elshorbagy-CV.pdf): full work history, education, training, certificates and skills.
